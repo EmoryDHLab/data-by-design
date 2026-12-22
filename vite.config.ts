@@ -50,7 +50,7 @@ export default defineConfig(({ isSsrBuild }) => ({
         "/prototypes/voyages/conceptual_map",
         "/prototypes/brooks_visualization/lib/empty-example",
       ],
-      dynamicRoutes: ["/about", "/events", ...CHAPTERS],
+      dynamicRoutes: ["/about", "/events", "/newsletter", ...CHAPTERS],
       robots: [robotOption],
     }),
   ],

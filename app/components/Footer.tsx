@@ -2,6 +2,11 @@ import SiteTitle from "./home/SiteTitle";
 import SocialLinks from "./SocialLinks";
 import { trackPreorderClick } from "~/analytics";
 import { classNames } from "~/utils";
+import {
+  NEWSLETTER_FORM_ACTION,
+  NEWSLETTER_HONEYPOT,
+  NEWSLETTER_TAG,
+} from "~/data/newsletter";
 
 // The funder and collaborator logos share everything but their height, so the
 // common part lives here. No hover: they aren't links, and nothing about a
@@ -137,7 +142,7 @@ export default function Footer() {
         </p>
         <form
           className="relative w-full max-w-md mb-8"
-          action="https://network.us21.list-manage.com/subscribe/post?u=7b24b85a700e666651850d816&amp;id=c6313e8a41&amp;f_id=003fa4e6f0"
+          action={NEWSLETTER_FORM_ACTION}
           method="post"
           id="mc-embedded-subscribe-form"
           name="mc-embedded-subscribe-form"
@@ -176,7 +181,7 @@ export default function Footer() {
               </svg>
             </button>
           </div>
-          <input type="hidden" name="tags" value="3021723" />
+          <input type="hidden" name="tags" value={NEWSLETTER_TAG} />
           <div aria-hidden="true" className="sr-only">
             {/*
                 Note from MailChimp - example real people should not fill this
@@ -185,7 +190,7 @@ export default function Footer() {
             */}
             <input
               type="text"
-              name="b_7b24b85a700e666651850d816_c6313e8a41"
+              name={NEWSLETTER_HONEYPOT}
               tabIndex={-1}
               value=""
               readOnly
