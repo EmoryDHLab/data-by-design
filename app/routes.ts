@@ -4,6 +4,7 @@ export default [
   index("routes/_index.tsx"),
   route("about", "routes/about.tsx"),
   route("events", "routes/events.tsx"),
+  route("newsletter", "routes/newsletter.tsx"),
   // chapters routes disabled: files renamed to *.tsx.bk
   // route("chapters", "routes/chapters.tsx", [
   //   route("change", "routes/chapters.change.tsx"),
